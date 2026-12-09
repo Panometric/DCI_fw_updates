@@ -1,0 +1,7 @@
+# Copyright (c) 2026 DCI. All rights reserved.
+# Proprietary and confidential. Unauthorized use, copying or distribution
+# is prohibited.
+#
+# Release files are served byte-for-byte: no EOL conversion (index.json is
+# signed over its exact bytes) and never Git LFS (Pages would serve pointers).
+c2/** -text -filter -diff

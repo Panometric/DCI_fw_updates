@@ -1,0 +1,11 @@
+Copyright (c) 2026 DCI. All rights reserved.
+
+This software and its documentation are proprietary and confidential
+information of DCI. No part of it may be used, copied, modified, merged,
+published, distributed, sublicensed or sold, in source or binary form,
+without the prior written permission of DCI.
+
+Third-party components (Zephyr RTOS, nRF Connect SDK, MCUboot and other
+modules fetched by west) remain under their own licenses. Files in this
+repository that adapt third-party code say so in their header, together with
+the original copyright holder and license.

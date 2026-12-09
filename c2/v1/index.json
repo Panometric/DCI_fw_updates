@@ -1,0 +1,1 @@
+{"schema":1,"board":"control2","seq":1,"releases":[{"ver":"3.0.0","epoch":1,"status":"recommended","date":"2026-12-09","url":"/c2/v1/fw/3.0.0/c2-3.0.0.bin","size":769443,"sha256":"c71ce932b6ecdec2fd2a98916292f71151b3049d61e85eb85d411ccdf0a6b581","min_hw":0}]}
