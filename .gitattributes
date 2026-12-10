@@ -5,3 +5,4 @@
 # Release files are served byte-for-byte: no EOL conversion (index.json is
 # signed over its exact bytes) and never Git LFS (Pages would serve pointers).
 c2/** -text -filter -diff
+chair/** -text -filter -diff

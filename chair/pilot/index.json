@@ -1,0 +1,17 @@
+{
+  "board": "control2",
+  "releases": [
+    {
+      "date": "2026-12-10",
+      "epoch": 4,
+      "min_hw": 0,
+      "sha256": "766b7ffcb78c3c6c32179a2caaebcf17314032982fb2a4846bb89260fe4cb4c1",
+      "size": 728370,
+      "status": "recommended",
+      "url": "/chair/chair-4.0.1.bin",
+      "ver": "4.0.1"
+    }
+  ],
+  "schema": 1,
+  "seq": 1
+}
